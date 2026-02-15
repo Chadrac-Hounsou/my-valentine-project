@@ -103,7 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
             Merci d'avoir dit oui. Clique sur le bouton pour m'écrire un petit message.
           </p>
           <div style="display:flex; justify-content:center;">
-            <button id="messageBtn" class="btn btn-yes">Écris moi un message alors</button>
+            <button id="messageBtn" class="btn btn-yes"><a href="https://wa.me/2290190482838"> Écris moi un message alors</a></button>
           </div>
         </div>
       `;
@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   function openMessagePrompt() {
-    const text = prompt("Écris ton message pour Régina :", "Tu rends mes journées plus belles...");
+    const text = prompt("Écris ton message:", "Tu rends mes journées plus belles...");
     if (text !== null) {
       const safe = escapeHtml(text);
       question.innerHTML = `
